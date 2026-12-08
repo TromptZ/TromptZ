@@ -12,6 +12,10 @@ Performance QA & Systems Diagnostics contributor focused on GPU/CPU profiling, V
 * **[Zelda: Tears of the Kingdom Clarity Patcher](https://github.com/TromptZ/Zelda-Tears-of-the-Kingdom-Clarity-Patcher)** — Native mod that removes the heavy distance fog and excessive bloom for a cleaner image with zero FPS loss and live visual previews.
 * **[TotK Textures2K Patcher](https://github.com/TromptZ/Tears-of-the-Kingdom-recomp-textures2k-patcher)** — Native tool that converts the 4K texture pack by HDPacks to 2K so low-VRAM GPUs (6–8 GB) don't stutter or crash while using the mod.
 * **[TotK Save Manager](https://github.com/TromptZ/Zelda-Tears-of-the-Kingdom-Save-Manager)** — Portable multi-profile save manager with automatic backups, playtime tracking, and Yuzu/Ryujinx/Switch save import.
+
+* **[TotK Draw Distance & LOD Patcher](https://github.com/TromptZ/Tears-of-the-Kingdom-Draw-Distance-LOD-Patcher)** - Native patcher that extends static scenery draw distance and widens the middle LOD band with zero CPU overhead and a 1 km safety cap against Panic Blood Moons.
+
+
   
 ### Featured Open-Source Contributions ([zortos293/Lichii](https://github.com))
 
