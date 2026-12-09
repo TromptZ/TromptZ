@@ -19,8 +19,8 @@ Performance QA & Systems Diagnostics contributor focused on GPU/CPU profiling, V
   
 ### Featured Open-Source Contributions ([zortos293/Lichii](https://github.com))
 
-- **PR #2556 — Vulkan Readback Batching:** Grouped per-buffer `CopyBuffer` readback submissions, cutting peak reader fence wait by **38.5%** (`473.8 ms/s → 291.5 ms/s`) with zero verification mismatches (follow-up to render-pass/scheduler profiling in **#2477**).
-- **6 GB VRAM Regression & Spill Triage (#2444, #2365):** Isolated `1.25+ GiB` host memory spills on Turing 6 GB hardware via clean-cache A/B testing and validated pre-release memory fixes.
+- **PR #2556 — Vulkan Readback Batching:** Grouped per-buffer `CopyBuffer` readback submissions, cutting peak reader fence wait by **38.5%** (`473.8 ms/s → 291.5 ms/s`) with zero verification mismatches.
+- **6 GB VRAM Spill Regression & Validation (PR #2393):** Isolated `1.25+ GiB` host memory spills on Turing 6 GB hardware via clean-cache A/B profiling and verified the pre-release ASTC batching fix (`0 MiB` host spill).
 
 
 ---
